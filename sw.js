@@ -1,4 +1,4 @@
-const CACHE='outlaw-v1';
+const CACHE='outlaw-v2';
 const CORE=['./','index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
 // 설치할 때 항상 서버의 최신 파일을 저장
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
